@@ -5,4 +5,5 @@ This package is still under heavy development and may undergo heavy changes.
 
 ## Authors
 Dr. Matheus Boni Vicari
+
 Dr. Phil Wilkes
